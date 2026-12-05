@@ -75,8 +75,8 @@ static const char *MENU_ITEMS[] = {
 static void sysutil_cb(u64 status, u64 param, void *userdata) {
     (void)param; (void)userdata;
     if (status == SYSUTIL_EXIT_GAME) g_running = 0;
-    else if (status == SYSUTIL_DRAWING_BEGIN) g_xmb_open = 1;
-    else if (status == SYSUTIL_DRAWING_END)   g_xmb_open = 0;
+    else if (status == SYSUTIL_DRAW_BEGIN) g_xmb_open = 1;
+    else if (status == SYSUTIL_DRAW_END)   g_xmb_open = 0;
 }
 
 static uint64_t now_ms(void) {
